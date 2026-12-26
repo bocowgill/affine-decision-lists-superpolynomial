@@ -1,0 +1,115 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: A superpolynomial lower bound for affine conjunction decision lists
+  description: >-
+    Let L be the length of a covering first-match list of conjunctions of signed
+    binary affine features that computes a nonconstant target parity. If rho is
+    the minimum number of actual feature labels whose linear parts XOR to the
+    target, then L is at least 2 to the power log2(2 rho) squared divided by 65536.
+    The dictionary and the tests may have arbitrary dependencies and overlaps.
+    Every rule is counted, including an unconditional default if one is present.
+    The proof uses a multiscale potential to find affine restrictions defined
+    by a short sequence of actual feature labels, then lifts the resulting
+    representation of the target back through those restrictions.
+  authors:
+    - Bo Cowgill
+  responsible_maintainers:
+    - Bo Cowgill
+  license: Apache-2.0
+classification:
+  arxiv: [cs.CC, cs.DM, math.CO, cs.LO]
+  msc2020: ['68Q17', '68Q25', '68Q12', '94B05']
+sources:
+  - title: A log-squared exponent for arbitrary affine dictionaries
+    authors: [Bo Cowgill]
+    type: original-proof
+    relationship: other
+    location: research-note.md and the historical W005 proof pinned in source-provenance.json
+    note: The paper proof is the source for the multiscale restriction method. The Lean development proves its endpoint with explicit uniform constants.
+  - title: Bounded Indistinguishability for Simple Sources
+    authors: [Andrej Bogdanov, Krishnamoorthy Dinesh, Yuval Filmus, Yuval Ishai, Avi Kaplan, Akshayaram Srinivasan]
+    id: https://doi.org/10.4230/LIPIcs.ITCS.2022.26
+    type: paper
+    relationship: background
+    location: Full version section 4.2 and Corollary 4.6
+    note: Formulates prediction from parities and proves a result for single DNFs.
+  - title: Subspace-Invariant AC0 Formulas
+    authors: [Benjamin Rossman]
+    id: https://lmcs.episciences.org/5641
+    type: paper
+    relationship: background
+    location: Theorem 1.1 and Lemma 4.1
+    note: The same distance arises in the subspace-coset model, with a different formula restriction.
+  - title: Shrinkage of Decision Lists and DNF Formulas
+    authors: [Benjamin Rossman]
+    id: https://doi.org/10.4230/LIPIcs.ITCS.2021.70
+    type: paper
+    relationship: background
+    location: Theorem 3
+    note: Shrinkage under independent coordinate restrictions.
+  - title: Decision List Compression by Mild Random Restrictions
+    authors: [Shachar Lovett, Kewen Wu, Jiapeng Zhang]
+    id: https://arxiv.org/abs/1909.10658
+    type: paper
+    relationship: background
+    location: Theorem 1.1
+    note: Width-dependent approximate compression of decision lists.
+related_formalizations:
+  - id: https://github.com/bocowgill/affine-decision-lists/tree/8e305682ea27b9af4a6241888948a2c79ad6e393
+    relationship: builds-on
+    note: Shares the feature, rule and distance model of the earlier quadratic lower bound. The multiscale proof does not import the quadratic theorem or its auxiliary proofs.
+status:
+  scope: >-
+    Exact covering-list rule count for an arbitrary indexed dictionary on a finite
+    binary space. The covering-list condition implies that the target has a finite
+    actual-label word. The theorem applies without a width bound, a regular
+    matroid assumption, or independent features. The approximate, partial
+    coverage and proof-calculus extensions are outside this formalization.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: AffineSuperpolynomial.affine_short_word
+      file: AffineSuperpolynomial/Theorem.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: AffineSuperpolynomial.affine_superpolynomial_lower_bound
+      file: AffineSuperpolynomial/Theorem.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: AffineSuperpolynomial.affine_rule_count_lower_bound
+      file: AffineSuperpolynomial/Theorem.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: Codex was used for Lean formalization, statement extraction, literature checking and local verification.
+  notes: The local Comparator comparison and kernel checks are in verification/REPORT.md.
+fidelity:
+  divergences: >-
+    The Lean proof makes the constant explicit and keeps the raw rule list intact,
+    using a separate table for nonempty tests before the first tautology. It uses
+    natural logarithms in the multiscale potential, and translates the final
+    estimate to binary logarithms. It treats the minimum representation length
+    via an attained natural infimum and permits arbitrary index types.
+review:
+  status: author-reviewed
+  reviewers:
+    - Bo Cowgill (responsible author and maintainer)
+    - OpenAI Codex (formalization and local assessment)
+    - OpenAI Codex (earlier scoped paper referee)
+  notes: >-
+    Bo Cowgill confirmed his review of the standalone result and his
+    responsibility as author and maintainer.
+    A fresh-context referee assessed the earlier paper theorem. The Lean port and
+    its explicit constant were checked locally with Comparator and the three
+    kernels. See verification/REPORT.md for the exact verification scope.

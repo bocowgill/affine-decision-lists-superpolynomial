@@ -1,0 +1,3 @@
+'AffineSuperpolynomial.affine_short_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineSuperpolynomial.affine_superpolynomial_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineSuperpolynomial.affine_rule_count_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

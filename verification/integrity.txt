@@ -1,0 +1,5 @@
+PASS 13 Lean files have module headers and satisfy source size limits
+PASS exactly three intentional Challenge holes and no solution holes or unsafe/native checks
+PASS all local Markdown file targets and text whitespace
+PASS historical goals bytes outside the one newly authorized section
+PASS 6 provenance hashes

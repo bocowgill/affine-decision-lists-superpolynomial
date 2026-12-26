@@ -1,0 +1,2 @@
+Local working directory: /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//affine-superpolynomial-comparator.flcgpP
+error: `lake comparator` sandboxes the code it checks with `bwrap`, which needs Linux namespaces.

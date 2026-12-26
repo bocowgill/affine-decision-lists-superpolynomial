@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AffineSuperpolynomial.affine_short_word",
+    "AffineSuperpolynomial.affine_superpolynomial_lower_bound",
+    "AffineSuperpolynomial.affine_rule_count_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,5 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+56a005855ea17e0b0958f73ec801ae140b0a1679
+leanprover/lean4:v4.35.0
+df0955d9a854859469b75ff6b425475f2a182a2f60a44a1f96e24c65bba939d7  lake-manifest.json

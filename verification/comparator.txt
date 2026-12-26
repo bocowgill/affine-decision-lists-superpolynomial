@@ -1,0 +1,18 @@
+Local working directory: /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//affine-superpolynomial-comparator.1dWRFS
+Build completed successfully (9057 jobs).
+⚠ [9047/9048] Built Challenge (10s)
+warning: Challenge.lean:60:8: declaration uses `sorry`
+warning: Challenge.lean:69:8: declaration uses `sorry`
+warning: Challenge.lean:77:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).
+2c9901e41f7161944ed35e896d42f56bf6e5acb7d6fe1114846c347aaa3fa86b  /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//affine-superpolynomial-comparator.1dWRFS/challenge.ndjson
+695092aa81fa7320a313ca350d258880440cae06135fd897fe7f3d6622de4636  /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//affine-superpolynomial-comparator.1dWRFS/solution.ndjson
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running con-ron kernel on solution
+con-ron: accepted 35510 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

@@ -1,0 +1,7 @@
+module
+
+public import Solution
+
+#print axioms AffineSuperpolynomial.affine_short_word
+#print axioms AffineSuperpolynomial.affine_superpolynomial_lower_bound
+#print axioms AffineSuperpolynomial.affine_rule_count_lower_bound

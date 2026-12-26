@@ -1,0 +1,44 @@
+{
+  "source_repository": "https://github.com/bocowgill-collaborations/chess-perfect-play",
+  "source_base_commit": "5c8e658bc8bd12392a3bbfa9a97540fc0d94ca6d",
+  "working_tree_provenance": "Some research notes were local, so their file hashes pin the actual inputs separately from the base commit.",
+  "source_artifacts": [
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-affine-exponential/log-square.md",
+      "sha256": "e5bf6da0d4e565ce4c53eb534d90037c8eefe6f1a008fd435278af46a6dfac83",
+      "role": "paper proof transcribed and sharpened to an explicit statement"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-affine-exponential/review.md",
+      "sha256": "cc98369781eadc123306a6a6534443ed7481691d394d60c9e1fef736cff8a46a",
+      "role": "scoped paper review, separate from verification of the standalone Lean port"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-affine-exponential/delivery.sha256",
+      "sha256": "f1818b8c67e6d848b9b0607cb13d9f6ab11b60c29804e58e1507b850779a9737",
+      "role": "historical continuation manifest"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-affine-partial-hour/delivery.sha256",
+      "sha256": "3937102fd187196db92cf33805e2d67cd98ed6be286ef458144607417cf848d9",
+      "role": "later preserved research manifest"
+    },
+    {
+      "path": "submissions/affine-decision-lists/Challenge.lean",
+      "sha256": "ce7f17017a0c52332d145edd659b8c922434f9620fbed7b6cadb3b69f3bf2d73",
+      "role": "statement model for the related quadratic theorem"
+    },
+    {
+      "path": "submissions/affine-decision-lists/verification/verified-proof.sha256",
+      "sha256": "e2689f3ee1fa3168a65771bb6a9498e12d4f4109db7c6a325e1eb7fcb179dfb4",
+      "role": "earlier standalone solution manifest"
+    }
+  ],
+  "related_public_version": "https://github.com/bocowgill/affine-decision-lists/tree/8e305682ea27b9af4a6241888948a2c79ad6e393",
+  "formalization": "OpenAI Codex, gpt-6.2-sol; no separate numeric effort setting exposed",
+  "open_followups": [
+    "unrestricted exponential rate",
+    "constant-error superpolynomial bound",
+    "formal proof-system transfer"
+  ]
+}
