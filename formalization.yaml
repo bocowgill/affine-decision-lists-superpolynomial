@@ -18,7 +18,7 @@ project:
     - Bo Cowgill
   license: Apache-2.0
 classification:
-  arxiv: [cs.CC, cs.DM, math.CO, cs.LO]
+  arxiv: [cs.CC, cs.DM, math.CO, cs.LO, econ.TH]
   msc2020: ['68Q17', '68Q25', '68Q12', '94B05']
 sources:
   - title: A log-squared exponent for arbitrary affine dictionaries

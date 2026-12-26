@@ -1,3 +1,5 @@
+PASS arxiv taxonomy codes: cs.CC, cs.DM, math.CO, cs.LO, econ.TH
+PASS msc2020 taxonomy codes: 68Q17, 68Q25, 68Q12, 94B05
 PASS metadata against schema v0.4
 Schema SHA-256: 25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce
 PASS all target records, source paths and exact axiom metadata
